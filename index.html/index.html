@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Miguel Bohorquez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Miguel Bohorquez</h1>
+            <p class="subtitle">Estudiante de Ingeniería Electrónica | 6to Semestre</p>
+            <p class="id-card">C.I: 30.135.639</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="projects">
+            <h2>Proyectos de Ingeniería</h2>
+            <div class="card-grid">
+                
+                <div class="card" onclick="detalle('Amplificador de Audio')">
+                    <h3>Amplificador de Audio</h3>
+                    <p>Implementación de etapas de potencia y filtrado de señales.</p>
+                    <span class="tag">Analógica</span>
+                </div>
+
+                <div class="card" onclick="detalle('Medidor de Nivel')">
+                    <h3>Medidor de Nivel de Agua</h3>
+                    <p>Sistema automatizado con sensores ultrasónicos y control de llenado.</p>
+                    <span class="tag">Control</span>
+                </div>
+
+            </div>
+        </main>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
